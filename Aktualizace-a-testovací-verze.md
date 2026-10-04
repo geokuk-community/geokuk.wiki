@@ -10,15 +10,15 @@ Když je nová verze, ukáže okno **Nová verze programu**:
 
 ![Nová verze programu](obrazky/aktualizace-nova-verze.png)
 
-- **Zobrazit web** – otevře stránku projektu,
-- **Stáhnout novou verzi** – stáhne a nainstaluje ji (viz níže),
+- **Aktualizovat** – stáhne a nainstaluje ji (viz níže),
+- **Zobrazit na webu** – otevře stránku projektu,
 - **Připomenout za týden** – nabídku této verze odloží o 7 dní. Stejně
   funguje zavření okna. Novější verzi GeoKuk nabídne hned. Ruční
   kontrola odklad nerespektuje.
 
 ## Windows (zip s přibalenou Javou)
 
-Po **Stáhnout novou verzi** se nová verze stáhne a GeoKuk se zeptá:
+Po **Aktualizovat** se nová verze stáhne a GeoKuk se zeptá:
 „Verze … je stažená a nainstaluje se při příštím spuštění. Restartovat
 GeoKuk teď?“
 
@@ -36,12 +36,12 @@ nenainstaluje, oznámí to a napíše, odkud nový zip stáhnout.
 
 ## Linux a macOS
 
-Po **Stáhnout novou verzi** GeoKuk nahradí `geokuk.jar` (předchozí
+Po **Aktualizovat** GeoKuk nahradí `geokuk.jar` (předchozí
 zůstane jako `geokuk.jar.bak`) a ohlásí „Verze … je stažená.
 Nainstaluje se, až GeoKuk ukončíte a spustíte znovu.“ Soubor programu
 se musí jmenovat přesně `geokuk.jar`.
 
-Kde se nová verze nainstalovat nedá, otevře **Stáhnout novou verzi**
+Kde se nová verze nainstalovat nedá, otevře **Aktualizovat**
 stránku verze v prohlížeči a stáhnete ji ručně.
 
 Každý stažený soubor se ověřuje kontrolním součtem, poškozené stažení

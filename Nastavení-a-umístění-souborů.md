@@ -8,7 +8,7 @@ Všechno, co si GeoKuk ukládá, je ve složce `data`:
 ```
 data
 ├── nastaveni.xml                 nastavení
-├── mapy                          vlastní mapy, co mapa to soubor .mapa (zakládáte sami)
+├── mapy                          vlastní mapy, co mapa to soubor .mapa
 ├── mapy-priklady                 ukázky vlastních map (zip pro Windows)
 ├── cache                         dlaždice map, lze smazat
 ├── gpx                           výchozí složka pro keše z GPX
@@ -41,7 +41,11 @@ U složek GeoGetu a GSAKu zapíná načítání volba **Aktivní**. Cestu
 můžete zadat celou (`D:\Kese`), nebo relativně, třeba `data\gpx`:
 relativní cesta se počítá od složky GeoKuk (ve Windows ta, ve které
 jsou složky `program` a `data`; na Linuxu a macOS složka
-s `geokuk.jar`). Změny platí po kliknutí na **Uložit**; když složka
+s `geokuk.jar`). Cesta uvnitř složky GeoKuk se v poli ukazuje jako
+`${GeoKuk}/data/gpx` a při přesunu nebo přejmenování složky GeoKuk se
+posune s ní; pod polem je pak „Relativně ke složce GeoKuk:“ a výsledná
+cesta. Cesta mimo složku GeoKuk zůstává pevná. Změny platí po kliknutí
+na **Uložit**; když složka
 neexistuje, GeoKuk ji založí (u GeoGetu a GSAKu jen se zaškrtnutým
 **Aktivní**).
 

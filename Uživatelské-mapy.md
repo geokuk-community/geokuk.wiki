@@ -10,9 +10,9 @@ nevyšla.
 
 ## Postup
 
-1. Ve složce `data` (ve Windows vedle složky `program`, na Linuxu
-   a macOS vedle `geokuk.jar`) vytvořte složku `mapy`. Program ji sám
-   nezakládá.
+1. Mapy patří do složky `mapy` ve složce `data` (ve Windows vedle
+   složky `program`, na Linuxu a macOS vedle `geokuk.jar`). GeoKuk ji
+   založí při startu.
 2. Každou mapu uložte do samostatného textového souboru s příponou
    `.mapa` v kódování UTF-8, třeba `data\mapy\cyklo.mapa`. Ve Windows
    zapněte zobrazení přípon, ať soubor není `cyklo.mapa.txt`. Takový
@@ -43,7 +43,7 @@ atribuce=Maps © Thunderforest, Data © OpenStreetMap contributors
 
 Název souboru bez přípony je označení mapy (tady `cyklo`): písmena bez
 diakritiky, číslice a pomlčky, na začátku ne pomlčka; velikost písmen
-se nerozlišuje. Dvě mapy se stejným názvem v menu nebo stejnou
+se nerozlišuje. Dvě uživatelské mapy se stejným názvem v menu nebo stejnou
 klávesovou zkratkou se nezobrazí ani jedna a GeoKuk to ohlásí při
 startu.
 
@@ -71,10 +71,14 @@ Vlastnosti se píšou bez označení mapy (`nazev=…`, ne `cyklo.nazev=…`).
 ## Přechod ze starší verze
 
 Soubor `data/uzivatelske-mapy.properties` ze starší verze GeoKuk
-nenačítá. Když ho najde, při startu připomene, ať mapy přesunete do
-složky `data/mapy`, každou do vlastního souboru `.mapa`. Z řádků
-`cyklo.nazev=…` se v souboru `cyklo.mapa` stane `nazev=…`. Pak starý
-soubor smažte.
+nenačítá. Dokud v něm nějaká mapa je, při startu připomene, ať mapy
+přesunete do složky `data/mapy`:
+
+- každou mapu do vlastního souboru pojmenovaného podle dosavadního
+  označení, třeba řádky `cyklo.…` do `cyklo.mapa`; tak zůstanou uložené
+  dlaždice v cache i vybraná mapa,
+- vlastnosti pište bez označení: `url=…` místo `cyklo.url=…`,
+- potom starý soubor smažte.
 
 Dodržujte podmínky poskytovatele mapy: uveďte atribuci a `hromadne=ano`
 nastavte jen u mapy, jejíž podmínky hromadné stahování dovolují.
