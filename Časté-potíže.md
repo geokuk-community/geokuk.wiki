@@ -1,0 +1,93 @@
+### Mapa se nezobrazuje, na dlaždicích je „Dlaždici se nepodařilo načíst“
+
+- Zkontrolujte připojení k internetu a že je zapnuté **Mapy > Online**.
+- „bez připojení k serveru mapy“ nebo „server mapy neodpovídá“: problém
+  se sítí nebo s firewallem; GeoKuk to sám zkouší znovu.
+- „server mapy vrátil chybu …“ u všech dlaždic jedné mapy: poskytovatel
+  mohl změnit adresu. Zkuste jinou mapu a podívejte se, jestli nevyšla
+  nová verze GeoKuku (**Nápověda > Zkontrolovat aktualizace...**). Do té
+  doby si můžete mapu zadat sami, viz
+  [[Uživatelské mapy|Uživatelské-mapy]] (příklady pro vestavěné mapy
+  jsou v ukázkách).
+- Bez internetu se zobrazí jen mapy, které už jsou v cache, viz
+  [[Mapové podklady a cache|Mapové-podklady-a-cache]].
+
+### Nevidím nalezené (nebo disablované) keše
+
+Výchozí filtr skrývá nalezené, disablované a archivované keše. Zapněte
+je v **Kešoidy > Filtr...** (F2) nebo ikonami na nástrojové liště, viz
+[[Filtry a zobrazení keší|Filtry-a-zobrazení-keší]].
+
+### Nevidím žádné keše
+
+Postupně zkontrolujte:
+
+1. Stavový řádek, pole **Vše:** – když je tam `0/0`, nic se nenačetlo.
+   Zkontrolujte složku v **Soubor > Umístění souborů...**. Databáze
+   GeoGetu a GSAKu se čtou, jen když je u nich zaškrtnuté **Aktivní**
+   (ve výchozím nastavení není), viz [[Načtení keší|Načtení-keší]].
+2. **Soubor > Přehled zdrojů...** – není u souboru zrušené **Načíst**?
+3. Pole **Filtr:** – když je číslo mnohem menší než u **Vše:**, keše
+   skrývá filtr. **Kešoidy > Implicitní výběr** (Alt+F2) ho vrátí do
+   výchozího stavu; zkontrolujte i **Výlet:**, **Hodnocení:**,
+   **BestOf:** a **Favorit:** na nástrojové liště.
+4. Je zaškrtnuté **Kešoidy > Zobrazovat kešoidy**?
+5. Keše mohou být mimo výřez: **Mapy > Zobrazit všechny keše**.
+
+### Načtení keší je pomalé nebo programu dochází paměť
+
+Při velkém počtu keší zvyšte paměť: ve Windows **Soubor > Paměť
+programu...** (platí od příštího spuštění), na Linuxu a macOS parametr
+Javy, třeba `java -Xmx2g -jar geokuk.jar`. Když paměť dojde úplně,
+GeoKuk napíše „Programu došla paměť, GeoKuk se ukončí.“ s radou, jak
+paměť zvýšit.
+
+### Zástupce hlásí „Unable to access jarfile“
+
+Složka s programem se přesunula. Spusťte ve složce znovu
+`GeoKuk-prvni-spusteni.cmd`, zástupci se opraví.
+
+### „GeoKuk už běží. Přepněte se do jeho okna.“
+
+GeoKuk nad stejnou složkou `data` už běží, třeba schovaný za jiným
+oknem nebo na hlavním panelu. Dvě kopie nad stejnými daty by si
+přepisovaly nastavení a výlety.
+
+### Hledání adresy nic nenajde
+
+Hledání potřebuje internet a režim **Mapy > Online**. V režimu offline
+okno napíše „Hledání adres potřebuje připojení k internetu, zapněte
+Mapy > Online.“, při chybě sítě „Hledání se nepodařilo: …“.
+
+### Místo ikon jsou tečky
+
+Na oddálené mapě (měřítko 12 a menší) a při více než 30 000 waypointech
+ve výřezu se keše kreslí jako tečky. Přibližte mapu, nebo zvolte
+**Kešoidy > Vždy ikony**.
+
+### Jak GeoKuk přenést na jiný počítač
+
+Zkopírujte celou složku s programem (ve Windows třeba `C:\GeoKuk`)
+i se složkou `data`. Ve Windows pak na novém počítači spusťte
+`GeoKuk-prvni-spusteni.cmd`.
+
+### Program hlásí, že do složky nelze zapisovat, nebo že je v synchronizované složce
+
+Přesuňte celou složku s programem jinam, třeba do `C:\GeoKuk`, viz
+[[Instalace a první spuštění|Instalace-a-první-spuštění]].
+
+### Uživatelská mapa není v menu Mapy
+
+- Soubor mapy musí být přímo ve složce `data\mapy` a mít příponu
+  `.mapa`. Mapy se čtou jen při startu, po změně GeoKuk restartujte.
+- Chyby v souborech map GeoKuk ukáže při startu v okně „Chyby
+  v uživatelských mapách ve složce …“, třeba „cyklo.mapa.txt: soubor má
+  příponu .txt, přejmenujte ho na cyklo.mapa“. Ve Windows zapněte
+  zobrazení přípon souborů.
+- Starý soubor `uzivatelske-mapy.properties` se nenačítá, viz
+  [[Uživatelské mapy|Uživatelské-mapy]].
+
+### Nic z toho nepomohlo
+
+Nahlaste problém přes **Nápověda > Zadat problém...**, viz
+[[Hlášení problémů|Hlášení-problémů]].

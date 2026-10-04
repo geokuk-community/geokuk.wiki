@@ -1,1 +1,37 @@
-Welcome to the geokuk wiki!
+GeoKuk je program pro plánování geovýletů nad českými mapami: zobrazí
+keše z GPX souborů, z GeoGetu nebo z GSAKu na mapách Mapy.cz,
+OpenStreetMap a Freemap Slovakia, umí v nich hledat, filtrovat je,
+plánovat cesty a mapu vytisknout nebo uložit pro GPS a Google Earth.
+Běží na Windows, Linuxu i macOS.
+
+Tato wiki popisuje verzi **6.2.0**.
+
+![Hlavní okno GeoKuku](obrazky/hlavni-okno.png)
+
+## Začínáme
+- [[Instalace a první spuštění|Instalace-a-první-spuštění]]
+- [[Přechod ze starší verze|Přechod-ze-starší-verze]]
+- [[Načtení keší|Načtení-keší]] – GPX, GeoGet, GSAK
+
+## Práce s programem
+- [[Ovládání mapy|Ovládání-mapy]] – myš, klávesy, stavový řádek
+- [[Mapové podklady a cache|Mapové-podklady-a-cache]] – výběr mapy, práce bez internetu
+- [[Filtry a zobrazení keší|Filtry-a-zobrazení-keší]]
+- [[Detail keše|Detail-keše]]
+- [[Hledání keše, adresy a souřadnic|Hledání]]
+- [[Výlety a cesty|Výlety-a-cesty]]
+- [[Tisk a rendrování map|Tisk-a-rendrování-map]]
+
+## Pro pokročilé
+- [[Uživatelské mapy|Uživatelské-mapy]]
+- [[Dálkové ovládání|Dálkové-ovládání]]
+- [[Nastavení a umístění souborů|Nastavení-a-umístění-souborů]]
+
+## Když něco nejde
+- [[Aktualizace a testovací verze|Aktualizace-a-testovací-verze]]
+- [[Hlášení problémů|Hlášení-problémů]]
+- [[Časté potíže|Časté-potíže]]
+
+Program stáhnete na stránce
+[Releases](https://github.com/geokuk-community/geokuk/releases), novinky
+jsou v [CHANGELOGu](https://github.com/geokuk-community/geokuk/blob/main/CHANGELOG.md).
