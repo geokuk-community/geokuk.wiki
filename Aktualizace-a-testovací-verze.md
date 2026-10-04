@@ -36,10 +36,9 @@ nenainstaluje, oznámí to a napíše, odkud nový zip stáhnout.
 
 ## Linux a macOS
 
-Po **Aktualizovat** GeoKuk nahradí `geokuk.jar` (předchozí
-zůstane jako `geokuk.jar.bak`) a ohlásí „Verze … je stažená.
-Nainstaluje se, až GeoKuk ukončíte a spustíte znovu.“ Soubor programu
-se musí jmenovat přesně `geokuk.jar`.
+Po **Aktualizovat** GeoKuk nahradí soubor programu, ze kterého běží
+(předchozí zůstane vedle s příponou `.bak`), a ohlásí „Verze … je
+stažená. Nainstaluje se, až GeoKuk ukončíte a spustíte znovu.“
 
 Kde se nová verze nainstalovat nedá, otevře **Aktualizovat**
 stránku verze v prohlížeči a stáhnete ji ručně.
