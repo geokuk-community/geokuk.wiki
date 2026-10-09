@@ -50,6 +50,8 @@ Klávesou **Insert** (**Cesty > Přidat do cesty**) přidáte vybranou keš
 nebo místo na nejvhodnější místo vybrané cesty; když žádná cesta není
 vybraná, použije se nejbližší, a když žádná není, založí se. **Delete** (**Odebrat z cesty**) bod odebere.
 
+Insert vloží bod do nejbližšího úseku cesty. Když se cesta kříží nebo vede kousek vedle sebe, přidejte bod raději **Ctrl + kliknutím** – to ho připojí vždy za poslední bod.
+
 ### Úpravy myší
 
 - tažením bodu ho přesunete; když ho přetáhnete zpátky na spojnici
