@@ -25,19 +25,20 @@ složky `data` (při vypnutém programu).
 
 ## Soubor > Umístění souborů
 
-Okno **Umístění souborů** má čtyři záložky:
+Okno **Umístění souborů** má pět záložek:
 
 | Záložka | Co v ní je |
 |---|---|
 | **Keše** | složka s GPX a datová složka GeoGetu, viz [[Načtení keší|Načtení-keší]] |
 | **GSAK** | datová složka GSAKu a jeho políčka, viz [[Načtení keší|Načtení-keší]] |
+| **OpenSAK** | datová složka OpenSAKu, viz [[Načtení keší|Načtení-keší]] |
 | **Rendr** | výstupní složky pro obrázky, KMZ a OziExplorer, viz [[Tisk a rendrování map|Tisk-a-rendrování-map]] |
 | **Program** | jen pro čtení: složka s programem, data, cesty, ikony, výlety, cache a log |
 
 ![Umístění souborů, záložka Program](obrazky/nastaveni-program.png)
 
 Pod každým polem je modře vidět, jakou složku program skutečně použije.
-U složek GeoGetu a GSAKu zapíná načítání volba **Aktivní**. Cestu
+U složek GeoGetu, GSAKu a OpenSAKu zapíná načítání volba **Aktivní**. Cestu
 můžete zadat celou (`D:\Kese`), nebo relativně, třeba `data\gpx`:
 relativní cesta se počítá od složky GeoKuk (ve Windows ta, ve které
 jsou složky `program` a `data`; na Linuxu a macOS složka
@@ -46,8 +47,9 @@ s `geokuk.jar`). Cesta uvnitř složky GeoKuk se v poli ukazuje jako
 posune s ní; pod polem je pak „Relativně ke složce GeoKuk:“ a výsledná
 cesta. Cesta mimo složku GeoKuk zůstává pevná. Změny platí po kliknutí
 na **Uložit**; když složka
-neexistuje, GeoKuk ji založí (u GeoGetu a GSAKu jen se zaškrtnutým
-**Aktivní**).
+neexistuje, GeoKuk ji založí. Složky GeoGetu, GSAKu a OpenSAKu musí
+existovat: se zaškrtnutým **Aktivní** Uložit ohlásí, že složka neexistuje
+nebo není dostupná, a nic neuloží.
 
 Složky pro cesty, ikony, výlety, cache a log nastavit nejde, jsou vždy
 ve složce `data`.

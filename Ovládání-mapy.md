@@ -91,8 +91,9 @@ zkratkami Alt+1, Alt+2 …
 | **Od pozice:** | vzdálenost a azimut od kříže k myši (jen když je kříž) |
 | **Vše:** | počet waypointů / počet keší celkem |
 | **Filtr:** | totéž po použití filtru; další dvě čísla jsou waypointy ve výřezu mapy bez filtru a s filtrem |
-| **Výlet:** | počet lovených / ignorovaných keší, pak soubor s cestami a počet bodů / cest |
-| **zdroje:** | počet načtených souborů s kešemi (přeškrtnuté číslo: soubory vypnuté v Přehledu zdrojů) a čas nejnovějšího z nich; kliknutím otevřete **Přehled zdrojů** (viz [[Načtení keší|Načtení-keší]]) |
+| **Výlet:** | počet lovených / ignorovaných keší |
+| soubor s cestami | jen když jsou nějaké cesty: jméno souboru (`*`, když je potřeba uložit) a počet waypointů / počet cest |
+| **Zdroje:** | pro každý typ zdroje keší (GPX, GeoGet, GSAK, OpenSAK) zaškrtávátko, název a ikona stavu; najetím myší se ukáže tabulka zdrojů, viz [[Načtení keší|Načtení-keší]] |
 
 Text v polích jde označit a zkopírovat.
 

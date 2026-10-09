@@ -88,8 +88,8 @@ Cesty se ukládají do GPX, výchozí složka je `data\cesty`. V menu
 | Exportovat cesty do GGT... | uloží seznam keší na cestách pro GeoGet |
 | Poslat kešoidy na cestách do Geogetu | předá keše na cestách GeoGetu přes schránku |
 
-Ve stavovém řádku za **Výlet:** je jméno otevřeného souboru, `*` když
-jsou v něm neuložené změny, a počet bodů a cest. Když cesty
+Když jsou otevřené nějaké cesty, ukazuje stavový řádek jméno otevřeného
+souboru, `*` když jsou v něm neuložené změny, a počet bodů a cest. Když cesty
 s neuloženými změnami zavíráte nebo ukončujete GeoKuk, program se
 zeptá v okně **Uložení změn v cestách** (**Uložit změny**, **Zahodit
 změny**, **Zrušit**). Vzdušné úseky se

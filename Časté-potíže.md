@@ -42,6 +42,20 @@ Javy, třeba `java -Xmx2g -jar geokuk.jar`. Když paměť dojde úplně,
 GeoKuk napíše „Programu došla paměť, GeoKuk se ukončí.“ s radou, jak
 paměť zvýšit.
 
+### Program je pomalý nebo mapa a menu sekají (Windows)
+
+Hlavně na noteboocích se zvětšením obrazovky (třeba 125 %) pomůže
+**Soubor > Zobrazení programu...**: vypněte **Zvětšovat podle Windows**
+(písmo a mapa budou menší, ale ostré), nebo **Hardwarové vykreslování
+(Direct3D)**. Změna platí od příštího spuštění, GeoKuk nabídne restart.
+
+### Okno GeoKuku má na hlavním panelu druhou ikonu
+
+Když jste GeoKuk připnuli na hlavní panel ve verzi starší než 6.3.0,
+okno se s touto ikonou nespojí. Starou ikonu odepněte a připněte znovu
+zástupce `GeoKuk.lnk` ze složky programu nebo GeoKuk z nabídky Start
+(pravé tlačítko > **Připnout na hlavní panel**).
+
 ### Zástupce hlásí „Unable to access jarfile“
 
 Složka s programem se přesunula. Spusťte ve složce znovu

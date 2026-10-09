@@ -26,9 +26,11 @@ nevyšla.
    „(vlastní)“. Na začátku každé ukázky je popis vlastností.
 3. Restartujte GeoKuk. Mapy se čtou jen při startu.
 
-Když je v některém souboru chyba, GeoKuk při startu ukáže okno „Chyby
-v uživatelských mapách ve složce …, tyto mapy se nezobrazí:“ se
-seznamem chyb. Ostatní mapy fungují dál.
+Když je v některém souboru chyba, GeoKuk při startu ukáže okno
+„GeoKuk: Chyba“ s textem „Chyby v uživatelských mapách ve složce …:“,
+pod ním chyby po souborech a řádek „Nezobrazí se:“ se soubory, ze kterých
+se mapa nenačetla. Mapa s neznámou vlastností se zobrazí, jen se chyba
+ohlásí. Ostatní mapy fungují dál.
 
 ## Příklad
 
@@ -60,7 +62,7 @@ startu.
 | `klavesa` | podtržené písmeno v menu |
 | `zkratka` | klávesová zkratka (např. `u`, `U` pro Shift+U, `F5`, `ctrl U`); nesmí kolidovat s vestavěnými mapami ani zkratkami programu |
 | `atribuce` | text vpravo dole v mapě (autor mapy) |
-| `hromadne` | `ano`, pokud mapu jde stahovat hromadně do cache (**Mapy > Postahovat dlaždice...**), výchozí `ne` |
+| `hromadne` | `ano`, pokud mapu jde stahovat hromadně do cache (**Mapy > Postahovat dlaždice...**), výchozí `ne`; u map ze serverů OpenStreetMap (`tile.openstreetmap.org`), Mapy.cz a Mapy.com (`mapy.cz`, `mapy.com`) a Waymarked Trails (`tile.waymarkedtrails.org`), včetně jejich subdomén, hromadné stahování nejde ani s `ano` |
 | `hlavicka.<jméno>` | hlavička požadavku (např. `Referer`); `{verze}` se nahradí verzí GeoKuku |
 
 Adresa smí obsahovat jen `{z}`, `{x}` a `{y}`. Když poskytovatel uvádí

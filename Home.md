@@ -1,17 +1,17 @@
 GeoKuk je program pro plánování geovýletů nad českými mapami: zobrazí
-keše z GPX souborů, z GeoGetu nebo z GSAKu na mapách Mapy.cz,
-OpenStreetMap a Freemap Slovakia, umí v nich hledat, filtrovat je,
+keše z GPX souborů, z GeoGetu, z GSAKu nebo z OpenSAKu na mapách Mapy.cz,
+OpenStreetMap, Freemap Slovakia, ČÚZK a ZBGIS, umí v nich hledat, filtrovat je,
 plánovat cesty a mapu vytisknout nebo uložit pro GPS a Google Earth.
 Běží na Windows, Linuxu i macOS.
 
-Tato wiki popisuje verzi **6.2.0**.
+Tato wiki popisuje verzi **6.3.0**.
 
 ![Hlavní okno GeoKuku](obrazky/hlavni-okno.png)
 
 ## Začínáme
 - [[Instalace a první spuštění|Instalace-a-první-spuštění]]
 - [[Přechod ze starší verze|Přechod-ze-starší-verze]]
-- [[Načtení keší|Načtení-keší]] – GPX, GeoGet, GSAK
+- [[Načtení keší|Načtení-keší]] – GPX, GeoGet, GSAK, OpenSAK
 
 ## Práce s programem
 - [[Ovládání mapy|Ovládání-mapy]] – myš, klávesy, stavový řádek

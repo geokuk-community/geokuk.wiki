@@ -23,7 +23,7 @@ Program stáhnete na stránce
 4. GeoKuk vedle vytvoří zástupce `GeoKuk.lnk`. Dál spouštějte jeho,
    klidně ho zkopírujte na plochu nebo připněte na hlavní panel. Do
    nabídky Start nebo na plochu ho přidá i **Soubor > Vytvořit
-   zástupce**.
+   zástupce...**.
 
 ![Složka GeoKuk po prvním spuštění](obrazky/instalace-slozka.png)
 

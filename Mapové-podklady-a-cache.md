@@ -15,10 +15,28 @@ Mapu vyberete v menu **Mapy** nebo klávesou:
 | OpenStreetMap | O | OpenStreetMap |
 | Slovensko turistická | – | Freemap Slovakia |
 | Slovensko ortofoto | – | Freemap Slovakia |
+| ČR ortofoto (ČÚZK) | – | ČÚZK |
+| ČR Základní topografická mapa (ČÚZK) | – | ČÚZK |
+| SR ortofoto (ZBGIS) | – | GKÚ Bratislava |
 
 Výchozí je Turistická. Autory mapy (atribuci) ukazuje text vpravo dole
 v mapě. Vlastní mapy z jiných zdrojů přidáte podle
 [[Uživatelské mapy|Uživatelské-mapy]].
+
+### Mapy ČR a SR z otevřených dat
+
+- **ČR ortofoto (ČÚZK)** a **ČR Základní topografická mapa (ČÚZK)**
+  jsou otevřená data Zeměměřického úřadu (ČÚZK). Ortofoto má měřítka
+  6 až 20, Základní topografická mapa 6 až 19.
+- **SR ortofoto (ZBGIS)** je ortofoto Slovenska z ZBGIS (GKÚ Bratislava),
+  měřítka 7 až 19.
+
+Mimo území České republiky, respektive Slovenska zůstane mapa prázdná.
+
+Poskytovatelé map, jejich licence a atribuce jsou v souboru
+`licence\MAPOVE-PODKLADY.txt` (v zipu pro Windows ve složce `licence`);
+stejný text ukáže **Nápověda > O programu**, tlačítko **Licence a použité
+knihovny**.
 
 ## Cache map na disku
 
@@ -55,9 +73,14 @@ stahování spustíte znovu pro stejný výřez.
 
 ![Hromadné stažení dlaždic](obrazky/mapy-postahovat.png)
 
-Hromadně jde stahovat mapy Mapy.cz a Freemap Slovakia. Mapu
-OpenStreetMap hromadně stahovat nejde (podmínky jejích serverů to
-zakazují), uživatelské mapy jen ty, které to mají povolené.
+Hromadně jde stahovat vestavěné mapy Freemap Slovakia (Slovensko
+turistická a Slovensko ortofoto). U ostatních vestavěných map (Mapy.cz,
+OpenStreetMap, ČR ortofoto a ČR Základní topografická mapa z ČÚZK, SR
+ortofoto ze ZBGIS) je tlačítko stahování v dialogu neaktivní a má text
+„Mapu … nelze stahovat hromadně“. Totéž tlačítko hlásí „Nejdřív zapněte
+Mapy > Ukládat mapy“, když je ukládání map vypnuté. Zobrazené dlaždice se do cache ukládají dál.
+Uživatelské mapy jde stahovat hromadně jen s `hromadne=ano`, viz
+[[Uživatelské mapy|Uživatelské-mapy]].
 
 ## Dlaždice se nenačetla
 

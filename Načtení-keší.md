@@ -1,7 +1,7 @@
 GeoKuk keše sám nestahuje. Čte je ze souborů, které máte z GeoGetu,
 GSAKu, z geocaching.com (Pocket Query) nebo z jiného programu. Odkud
-je čte, nastavíte v **Soubor > Umístění souborů...**, záložky **Keše**
-a **GSAK**.
+je čte, nastavíte v **Soubor > Umístění souborů...**, záložky **Keše**,
+**GSAK** a **OpenSAK**.
 
 ![Umístění souborů, záložka Keše](obrazky/nacteni-umisteni-kese.png)
 
@@ -74,31 +74,96 @@ nálezu.
 
 ![Umístění souborů, záložka GSAK](obrazky/nacteni-umisteni-gsak.png)
 
+## OpenSAK
+
+GeoKuk umí číst keše i z databází OpenSAKu:
+
+1. Otevřete **Soubor > Umístění souborů...**, záložku **OpenSAK**.
+2. U „Datová složka OpenSAKu.“ zaškrtněte **Aktivní**.
+3. Zkontrolujte cestu a klikněte na **Uložit**.
+
+Výchozí složka je ve Windows `Documents\opensak`, když existuje, jinak
+`%APPDATA%\opensak`, na macOS `~/Library/Application Support/opensak`,
+na Linuxu `~/.local/share/opensak`. GeoKuk načte každou databázi `.db`
+v této složce. Se zaškrtnutým **Načítat až po vybrání** se nová databáze
+načte, až ji zapnete ve stavovém řádku nebo v **Přehledu zdrojů**.
+
 ## Kdy se keše načtou
 
 - při startu programu,
 - sami, když se soubory ve složkách změní (GeoKuk je kontroluje každých
   10 sekund) – třeba po exportu z GeoGetu nebo importu v GSAKu,
 - po uložení změněné složky v **Umístění souborů**,
-- po změně nicku nebo výběru zdrojů v **Přehledu zdrojů**.
+- po změně nicku nebo výběru zdrojů ve stavovém řádku nebo v
+  **Přehledu zdrojů**.
 
 Když GeoGet nebo GSAK do databáze právě zapisuje, zůstanou na mapě
 dříve načtené keše a nové se načtou, až zápis skončí.
 
+## Zdroje ve stavovém řádku
+
+Vpravo ve stavovém řádku je blok **Zdroje:** s jedním přepínačem pro
+každý typ zdroje zapnutý v **Umístění souborů** (GPX, GeoGet, GSAK,
+OpenSAK). Každý přepínač je zaškrtávátko, název typu a ikona stavu:
+
+- zaškrtávátko má tři stavy: zaškrtnuté (načítají se všechny položky),
+  částečně zaškrtnuté (některé položky typu jsou vypnuté) a prázdné
+  (typ je vypnutý); klikem typ vypnete, nebo zapnete s dřívějším
+  výběrem položek,
+- název vypnutého typu je šedý,
+- ikona stavu ukazuje, že je typ načtený, že se načítá, že databázi
+  drží zamčenou jiný program, nebo chybu; u zamčeného zdroje a chyby je
+  důvod v bublině po najetí myší na ikonu,
+- když je problém s datovou složkou typu (neexistuje, není dostupná,
+  není čitelná nebo je prázdná), ukazuje ikona chybu a bublina radí
+  „Zkontrolujte složku v Soubor > Umístění souborů.“; řádek typu v
+  tabulce má ve sloupci Stav text problému.
+
+V okně užším než 900 pixelů názvy typů odpadnou, zůstane zaškrtávátko
+a ikona stavu; položky typu se pak ukážou najetím na ikonu a v tabulce
+chybí sloupec Velikost.
+
+Ctrl+klik (na macOS ⌘+klik) na zaškrtávátko načítá jen tento typ
+a ostatní typy vypne.
+
+Najetí myší na **Zdroje:** ukáže tabulku všech zdrojů, najetí na název
+typu jen jeho položky. Tabulka se zavře, když myš opustí blok i tabulku,
+nebo klávesou Esc.
+
+Při načítání ukazuje stavový řádek průběh s typem zdroje a cestou v jeho
+datové složce, třeba `GSAK\Default\sqlite.db3`; plná cesta je v bublině.
+Soubory se zapínají a vypínají i během načítání. Přepnutí načte znovu
+jen změněné zdroje a ty, které se s nimi překrývají (stejné keše ve více
+zdrojích).
+
 ## Přehled zdrojů
 
-**Soubor > Přehled zdrojů...** (nebo kliknutí na **zdroje** vpravo
-ve stavovém řádku) ukáže, ze kterých souborů se keše načetly:
+**Soubor > Přehled zdrojů...** ukáže stejnou tabulku jako najetí na
+**Zdroje:** ve stavovém řádku, jde ji otevřít i během načítání. Pod
+tabulkou je čas nejnovějších dat. Nad ní jsou odkazy **Vše zapnout** a
+**Vše vypnout**.
 
 | Sloupec | Význam |
 |---|---|
-| Zdroj | soubor nebo složka |
-| Načíst | zrušením zaškrtnutí soubor (nebo celou složku) přestanete načítat |
-| WP braných | waypointy, které se opravdu použily |
-| WP celkem | všechny waypointy v souboru |
+| Načíst | zrušením zaškrtnutí soubor (nebo celý typ) přestanete načítat |
+| Zdroj | typ zdroje (tučně) a pod ním jeho soubory a databáze; plná cesta je v bublině |
+| Velikost | velikost na disku (v úzkém okně chybí) |
+| WP | počet použitých waypointů; použilo-li se méně než je v souboru, je ve tvaru `1 234 z 1 500  ≠` |
+| Stav | načteno, načítá se (s procenty), čeká na načtení, zamčeno jiným programem, chyba čtení, vypnuto |
 
-Když je stejný waypoint ve více souborech, použije se jen jednou;
-proto může být „WP braných“ menší než „WP celkem“.
+Klik do sloupce **Načíst** u souboru nebo databáze vypnutého typu
+zapne typ jen s touto položkou. Ctrl+klik (na macOS ⌘+klik) do sloupce
+**Načíst** u položky načítá z jejího typu jen ji, u typu jen tento typ
+(ostatní typy se vypnou). Pravé tlačítko na řádku
+otevře nabídku: u typu **Načítat jen …**, **Načítat všechny položky …**
+a **Nenačítat …**, u položky **Načítat jen tuto**, **Načítat všechny
+v typu …** a **Nenačítat tuto**.
+
+Řádky typů jsou podbarvené šedě výrazněji, jejich soubory střídavě.
+Vypnuté řádky jsou šedé. Když je stejná keš ve více zdrojích, ukáže se
+ze zdroje s nejnovějšími daty a v druhém zdroji se neukazuje; číslo ve
+sloupci **WP** je pak zvýrazněné barvou a bublina říká, kolik keší se neukazuje,
+protože jsou ve více zdrojích.
 
 ![Přehled zdrojů](obrazky/nacteni-prehled-zdroju.png)
 

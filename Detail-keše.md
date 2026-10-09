@@ -10,7 +10,7 @@ Detail obsahuje:
   tmavě šedě, archivovaná červeně),
 - ikonu druhu a ikonu vztahu (nalezená, vlastní),
 - vzdálenost a směr od domova (domov nastavíte v **Soubor > Jsem
-  doma**),
+  doma...**),
 - nadmořskou výšku, je-li v datech,
 - kód keše (červeně), typ, datum založení a autora,
 - tři tlačítka pro výlet: lovím, ignoruji, nevím (viz
