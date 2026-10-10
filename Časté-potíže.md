@@ -37,7 +37,7 @@ Postupně zkontrolujte:
 ### Načtení keší je pomalé nebo programu dochází paměť
 
 Při velkém počtu keší zvyšte paměť: ve Windows **Soubor > Paměť
-programu...** (platí od příštího spuštění), na Linuxu a macOS parametr
+programu...** (platí od příštího spuštění, GeoKuk nabídne restart), na Linuxu a macOS parametr
 Javy, třeba `java -Xmx2g -jar geokuk.jar`. Když paměť dojde úplně,
 GeoKuk napíše „Programu došla paměť, GeoKuk se ukončí.“ s radou, jak
 paměť zvýšit.
@@ -75,9 +75,10 @@ Mapy > Online.“, při chybě sítě „Hledání se nepodařilo: …“.
 
 ### Místo ikon jsou tečky
 
-Na oddálené mapě (měřítko 12 a menší) a při více než 30 000 waypointech
-ve výřezu se keše kreslí jako tečky. Přibližte mapu, nebo zvolte
-**Kešoidy > Vždy ikony**.
+Na oddálené mapě (měřítko 12 a menší) a při více waypointech ve výřezu, než
+je limit ikon (výchozí 90 000), se keše kreslí jako tečky. Přibližte mapu,
+zvyšte limit v **Kešoidy > Limity kreslení...**, nebo zvolte **Kešoidy > Vždy
+ikony**.
 
 ### Jak GeoKuk přenést na jiný počítač
 

@@ -65,9 +65,12 @@ které nejsou keše, šedé. Dodatečné waypointy mají barvu podle svého druh
 modré, stage multin žluté). Nalezené jsou menší, vlastní mají tmavý obrys,
 neaktivní a archivované jsou světlejší.
 
-Když je ve výřezu víc než 30 000 waypointů, kreslí se vždy tečky.
-V režimu **Vždy ikony** se místo toho ve stavovém řádku objeví
-„Překročen limit 30000 waypointů“ – přibližte mapu nebo zúžte filtr.
+Když je ve výřezu víc waypointů než limit ikon (výchozí 90 000), kreslí se
+tečky. Nad limitem teček (výchozí 300 000) se keše nekreslí vůbec a stavový
+řádek ukáže „Limit 300 000 teček“ – přibližte mapu nebo zužte filtr. V režimu
+**Vždy ikony** se nad limitem ikon objeví „Limit 90 000 waypointů“. Oba limity
+nastavíte v **Kešoidy > Limity kreslení...**: nižší limit ikon zrychlí posun
+mapy, vyšší limit teček potřebuje víc paměti.
 
 ![Tečky na oddálené mapě](obrazky/zobrazeni-tecky.png)
 
