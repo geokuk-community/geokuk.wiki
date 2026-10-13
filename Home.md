@@ -4,7 +4,7 @@ OpenStreetMap, Freemap Slovakia, ČÚZK a ZBGIS, umí v nich hledat, filtrovat j
 plánovat cesty a mapu vytisknout nebo uložit pro GPS a Google Earth.
 Běží na Windows, Linuxu i macOS.
 
-Tato wiki popisuje verzi **6.3.0**.
+Tato wiki popisuje verzi **6.4.0**.
 
 ![Hlavní okno GeoKuku](obrazky/hlavni-okno.png)
 

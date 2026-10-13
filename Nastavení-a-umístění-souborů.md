@@ -11,6 +11,7 @@ data
 ├── mapy                          vlastní mapy, co mapa to soubor .mapa
 ├── mapy-priklady                 ukázky vlastních map (zip pro Windows)
 ├── cache                         dlaždice map, lze smazat
+├── offline-mapy                  mapy .map pro podklad Offline mapa
 ├── gpx                           výchozí složka pro keše z GPX
 ├── cesty                         uložené cesty (GPX)
 ├── ikony                         vlastní ikony (moje) a od jiných (ostatni)
@@ -25,13 +26,14 @@ složky `data` (při vypnutém programu).
 
 ## Soubor > Umístění souborů
 
-Okno **Umístění souborů** má pět záložek:
+Okno **Umístění souborů** má šest záložek:
 
 | Záložka | Co v ní je |
 |---|---|
 | **Keše** | složka s GPX a datová složka GeoGetu, viz [[Načtení keší|Načtení-keší]] |
 | **GSAK** | datová složka GSAKu a jeho políčka, viz [[Načtení keší|Načtení-keší]] |
 | **OpenSAK** | datová složka OpenSAKu, viz [[Načtení keší|Načtení-keší]] |
+| **Mapy** | složka s offline mapami (soubory `.map` a stažená témata), viz [[Offline mapa|Mapové-podklady-a-cache#offline-mapa]] |
 | **Rendr** | výstupní složky pro obrázky, KMZ a OziExplorer, viz [[Tisk a rendrování map|Tisk-a-rendrování-map]] |
 | **Program** | jen pro čtení: složka s programem, data, cesty, ikony, výlety, cache a log |
 

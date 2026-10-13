@@ -49,6 +49,12 @@ Hlavně na noteboocích se zvětšením obrazovky (třeba 125 %) pomůže
 (písmo a mapa budou menší, ale ostré), nebo **Hardwarové vykreslování
 (Direct3D)**. Změna platí od příštího spuštění, GeoKuk nabídne restart.
 
+**Soubor > Zobrazení programu...** má ještě rámeček **Mapa** (platí hned,
+na Linuxu a macOS je to jediný obsah okna): u offline mapy zvolte
+**Rychlejší**, když kreslí pomalu (menší dlaždice zvětší systém), nebo
+zmenšete písmo a ikony na mapě (80 až 150 %). Viz
+[[Offline mapa|Mapové-podklady-a-cache#offline-mapa]].
+
 ### Okno GeoKuku má na hlavním panelu druhou ikonu
 
 Když jste GeoKuk připnuli na hlavní panel ve verzi starší než 6.3.0,

@@ -18,6 +18,7 @@ Mapu vyberete v menu **Mapy** nebo klávesou:
 | ČR ortofoto (ČÚZK) | – | ČÚZK |
 | ČR Základní topografická mapa (ČÚZK) | – | ČÚZK |
 | SR ortofoto (ZBGIS) | – | GKÚ Bratislava |
+| Offline mapa | V | soubory .map v počítači, viz [[Offline mapa|Mapové-podklady-a-cache#offline-mapa]] |
 
 Výchozí je Turistická. Autory mapy (atribuci) ukazuje text vpravo dole
 v mapě. Vlastní mapy z jiných zdrojů přidáte podle
@@ -38,6 +39,71 @@ Poskytovatelé map, jejich licence a atribuce jsou v souboru
 stejný text ukáže **Nápověda > O programu**, tlačítko **Licence a použité
 knihovny**.
 
+## Offline mapa
+
+Podklad **Mapy > Offline mapa** (klávesa **V**) kreslí vektorovou mapu
+přímo v počítači ze souborů `.map` (formát mapsforge), bez internetu.
+
+### Kde vzít mapy
+
+Soubory `.map` si stáhněte sami, například z
+[osm.paws.cz](https://osm.paws.cz/) (česká a slovenská mapa s turistickým
+značením) nebo z [OpenAndroMaps](https://www.openandromaps.org/). Data
+jsou z OpenStreetMap, © přispěvatelé OpenStreetMap, licence
+[ODbL](https://www.openstreetmap.org/copyright); atribuci GeoKuk kreslí
+v rohu mapy.
+
+### Kam je dát
+
+Soubory `.map` dejte do složky `data\offline-mapy` (GeoKuk ji při startu
+založí). Jinou složku nastavíte v **Soubor > Umístění souborů** na
+záložce **Mapy**. Více map ve složce, třeba Česko a Slovensko, se kreslí
+naráz. Mapu zkopírovanou do složky za běhu GeoKuk sám načte; dokud se
+kopíruje, kreslí se ostatní mapy.
+
+Vykreslené dlaždice se ukládají do cache map (`data\cache`).
+
+### Téma (vzhled mapy)
+
+Vzhled mapy volíte v **Mapy > Téma offline mapy**. Vestavěná témata jsou
+Výchozí, Osmarender, Cyklo (Biker) a Motorkářské (Motorider). Jiné téma
+(soubor `.zip` nebo `.xml`, například paws z osm.paws.cz) stáhněte
+a dejte do složky offline map neupravené, se souborem licence od jeho
+autora; nabídne se pak v témže podmenu pod vestavěnými. Položka **Jiný
+soubor…** otevře výběr souboru kdekoli na disku. Některá témata mají
+nekomerční licenci (například CC BY-NC-SA) a smějí se používat jen
+v souladu s ní; GeoKuk je s programem nedodává.
+
+### Ostrá a Rychlejší
+
+V **Soubor > Zobrazení programu...**, rámeček **Mapa**, volíte u offline
+mapy **Ostrá**, nebo **Rychlejší**. Rychlejší kreslí dlaždice v menším
+rozlišení a systém je zvětší; hodí se pro pomalejší počítač, když
+Windows zvětšují obrazovku nad 100 %. Velikost písma a ikon na mapě
+nastavíte tamtéž (80 až 150 %). Změna platí hned.
+
+### Přehledová mapa
+
+Zip s programem obsahuje v `data\offline-mapy` přehledovou mapu světa
+`prehled-svet-ne.map` (pevnina, moře, státní hranice a české názvy
+států; Made with Natural Earth, volné dílo). Offline mapa tak ukáže
+celý svět i bez stažených map, ale jen do zhruba 10. měřítka, na
+podrobnějších měřítkách už jen jednobarevná plocha; podrobnosti dodá až
+mapa `.map` z internetu.
+
+Přehledová mapa je jen v zipu pro Windows a jen ve výchozí složce
+`data\offline-mapy`. Na Linuxu a macOS (samotný `geokuk.jar`) ani
+s vlastní složkou offline map ji nemáte; soubor můžete zkopírovat ze
+zipu. Smazat ji můžete, GeoKuk ji znovu nepřidá.
+
+### Když mapa nejde
+
+Pokud ve složce není žádný soubor `.map`, ukáže se na dlaždici
+„Offline mapa: ve složce nejsou soubory .map“ a „Složka: Soubor >
+Umístění souborů“. Jediná poškozená mapa se ohlásí jménem souboru
+(například „cr.map nejde otevřít“). Je-li poškozená mapa vedle dobré,
+kreslí se ta dobrá.
+
 ## Cache map na disku
 
 Stažené dlaždice map si GeoKuk ukládá do složky `data\cache`, takže se
@@ -51,6 +117,8 @@ znovu.
 s mapami z cache. V režimu offline se zobrazí jen dlaždice, které už
 jsou v cache; nefunguje hledání adresy, kontrola aktualizací ani
 hromadné stahování.
+
+Offline mapa (viz [[výše|Mapové-podklady-a-cache#offline-mapa]]) internet nepotřebuje.
 
 ## Hromadné stažení map na výlet
 
