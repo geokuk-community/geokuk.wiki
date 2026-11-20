@@ -26,11 +26,14 @@ Tato wiki popisuje verzi **6.4.0**.
 - [[Uživatelské mapy|Uživatelské-mapy]]
 - [[Dálkové ovládání|Dálkové-ovládání]]
 - [[Nastavení a umístění souborů|Nastavení-a-umístění-souborů]]
+- [[Tvorba vlastních ikon|Tvorba-vlastních-ikon]] – vlastní sady ikon a změny vestavěné sady
+- [[České geodetické body|České-geodetické-body]] – body z DATAZ spárované s waymarky
 
 ## Když něco nejde
 - [[Aktualizace a testovací verze|Aktualizace-a-testovací-verze]]
 - [[Hlášení problémů|Hlášení-problémů]]
 - [[Časté potíže|Časté-potíže]]
+- [[HTTP proxy|HTTP-proxy]] – internet jen přes proxy
 
 Program stáhnete na stránce
 [Releases](https://github.com/geokuk-community/geokuk/releases), novinky

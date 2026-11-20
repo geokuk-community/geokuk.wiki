@@ -2,7 +2,8 @@
 
 - Zkontrolujte připojení k internetu a že je zapnuté **Mapy > Online**.
 - „bez připojení k serveru mapy“ nebo „server mapy neodpovídá“: problém
-  se sítí nebo s firewallem; GeoKuk to sám zkouší znovu.
+  se sítí nebo s firewallem; GeoKuk to sám zkouší znovu. Když jde
+  internet jen přes proxy, viz [[HTTP proxy|HTTP-proxy]].
 - „server mapy vrátil chybu …“ u všech dlaždic jedné mapy: poskytovatel
   mohl změnit adresu. Zkuste jinou mapu a podívejte se, jestli nevyšla
   nová verze GeoKuku (**Nápověda > Zkontrolovat aktualizace...**). Do té

@@ -20,6 +20,9 @@ data
 └── log                           log a chybová hlášení
 ```
 
+Jak do složky `ikony` připravit vlastní ikony, popisuje
+[[Tvorba vlastních ikon|Tvorba-vlastních-ikon]].
+
 Celou složku s programem můžete přesunout nebo zkopírovat i s daty,
 třeba na jiný počítač nebo na flash disk. Zálohu uděláte zkopírováním
 složky `data` (při vypnutém programu).

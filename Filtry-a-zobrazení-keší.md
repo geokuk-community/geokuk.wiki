@@ -109,4 +109,5 @@ jako vestavěná sada
 a musí obsahovat soubor `skla.txt`. Po nakopírování zvolte **Ikony >
 Přenačíst ikony**. **Výběr fenotypu...**
 (F6) určí, které doplňkové značky se na ikonách kreslí (třeba
-vyluštěnost nebo terén); na filtr nemá vliv.
+vyluštěnost nebo terén); na filtr nemá vliv. Podrobně viz
+[[Tvorba vlastních ikon|Tvorba-vlastních-ikon]].

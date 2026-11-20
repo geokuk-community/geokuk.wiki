@@ -23,8 +23,8 @@ GeoKuk čte:
 - starší soubory `.geokuk` (export starších verzí GeoKuku; nová verze
   je jen čte).
 
-Kromě keší umí zobrazit i Munzee, Waymarky, české geodetické body
-a obecné waypointy.
+Kromě keší umí zobrazit i Munzee, Waymarky,
+[[české geodetické body|České-geodetické-body]] a obecné waypointy.
 
 Jinou složku nastavíte v **Soubor > Umístění souborů...**, záložka
 **Keše**, pole „Složka s keškami (GPX) získanými z Geogetu nebo jiného

@@ -18,8 +18,11 @@
 - [[Uživatelské mapy|Uživatelské-mapy]]
 - [[Dálkové ovládání|Dálkové-ovládání]]
 - [[Nastavení a umístění souborů|Nastavení-a-umístění-souborů]]
+- [[Tvorba vlastních ikon|Tvorba-vlastních-ikon]]
+- [[České geodetické body|České-geodetické-body]]
 
 **Když něco nejde**
 - [[Aktualizace a testovací verze|Aktualizace-a-testovací-verze]]
 - [[Hlášení problémů|Hlášení-problémů]]
 - [[Časté potíže|Časté-potíže]]
+- [[HTTP proxy|HTTP-proxy]]
