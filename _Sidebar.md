@@ -8,10 +8,13 @@
 **Práce s programem**
 - [[Ovládání mapy|Ovládání-mapy]]
 - [[Mapové podklady a cache|Mapové-podklady-a-cache]]
+- [[Offline mapy|Offline-mapy]]
 - [[Filtry a zobrazení keší|Filtry-a-zobrazení-keší]]
 - [[Detail keše|Detail-keše]]
 - [[Hledání keše, adresy a souřadnic|Hledání]]
 - [[Výlety a cesty|Výlety-a-cesty]]
+- [[Plánovač challenge|Plánovač-challenge]]
+- [[Turistické známky|Turistické-známky]]
 - [[Tisk a rendrování map|Tisk-a-rendrování-map]]
 
 **Pro pokročilé**

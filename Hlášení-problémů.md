@@ -1,9 +1,14 @@
 ## Přehled problémů
 
-Když se při práci něco nepovede (soubor s kešemi nejde přečíst,
-databáze je zamčená, dlaždice se nedá uložit …), otevře GeoKuk okno
-**Přehled problémů**. Každý řádek popisuje, co program dělal a proč to
-selhalo.
+Když se při práci něco nepovede (třeba dlaždice se nedá uložit),
+otevře GeoKuk okno **Přehled problémů**. Každý řádek popisuje, co
+program dělal a proč to selhalo.
+
+Problémy se zdroji keší (soubor nejde přečíst celý, databázi drží
+zamčenou jiný program, složka není dostupná) okno neotevírají. Ukazuje
+je **Soubor > Přehled zdrojů...** ve sloupci **Stav** a ikona typu
+zdroje ve stavovém řádku, viz
+[[Načtení keší|Načtení-keší#když-se-keše-nenačtou]].
 
 ![Přehled problémů](obrazky/problemy-prehled.png)
 
@@ -24,8 +29,11 @@ Chyby a nápady se hlásí na GitHubu, v sekci
 
 1. Zvolte **Nápověda > Zadat problém...**.
 2. Ukáže se okno **Informace pro hlášení chyby** s údaji o programu
-   (verze, systém, paměť, umístění složek, poslední chyby a události,
-   konec logu). Projděte je; domovská složka je v nich zkrácená na `~`.
+   (verze, systém, paměť, umístění složek, offline mapy, počet
+   zobrazených dlaždic od spuštění, poslední chyby a události, konec
+   logu). Projděte je; domovská složka je v nich zkrácená na `~`
+   a z internetových adres jsou vynechané parametry a přihlašovací
+   údaje (místo parametrů je `?…`). Velikost okna jde měnit.
 3. Klikněte na **Nahlásit na GitHubu**. V prohlížeči se otevře nové
    issue s předvyplněnými informacemi. Do adresy se vejde jen zhruba
    6 000 znaků, delší informace se zkrátí; celé je zkopírujete
@@ -42,6 +50,11 @@ kliknutí na číslo verze vpravo v řádku menu.
 
 Před odesláním zkontrolujte, že v textu není nic, co nechcete
 zveřejnit: issue na GitHubu je veřejné.
+
+Když se program zasekne aspoň na sekundu, zapíše to mezi poslední
+události v **Informacích pro hlášení chyby**, i s místem, kde se
+zasekl; to pomůže chybu najít. Doba, kdy byl počítač uspaný, se za
+zásek nepočítá.
 
 ## Log
 

@@ -1,6 +1,6 @@
 Dálkové ovládání dovolí jiným programům na stejném počítači ovládat
-GeoKuk: posunout mapu, přepnout mapu, vybrat keš, znovu načíst keše
-a zjistit stav. Je určené pro autory doplňků a skriptů; běžný uživatel
+GeoKuk: posunout mapu, přepnout mapu, otevřít kešoid, přenést okno
+do popředí, znovu načíst keše a zjistit stav. Je určené pro autory doplňků a skriptů; běžný uživatel
 ho nepotřebuje.
 
 ## Zapnutí
@@ -24,6 +24,7 @@ ovládání nejde spustit. Port 48321 už používá jiný program. …“
 GET  http://127.0.0.1:48321/stav
 POST http://127.0.0.1:48321/pozice?lat=50.08&lon=14.42&meritko=15
 POST http://127.0.0.1:48321/kes?kod=GC12345
+POST http://127.0.0.1:48321/popredi
 POST http://127.0.0.1:48321/podklad?jmeno=TURIST_M
 POST http://127.0.0.1:48321/prenacti
 ```
@@ -32,7 +33,8 @@ POST http://127.0.0.1:48321/prenacti
 |---|---|
 | `GET /stav` | vrátí verzi, střed mapy (`lat`, `lon`), měřítko, mapu a počet waypointů |
 | `POST /pozice` | přesune mapu na `lat`, `lon` (desetinné stupně), volitelně `meritko` |
-| `POST /kes` | vybere načtenou keš podle kódu a posune na ni mapu |
+| `POST /kes` | vystředí mapu na načtený kešoid a otevře jeho detail, i když ho skrývá filtr; `kod` může být kód (`GC12345`, `WM1A2B`, `OC1A2B` …), odkaz (`https://coord.info/GC12345`) nebo text s kódem. Okno GeoKuku se přitom přenese do popředí, `&focus=ne` to vypne |
+| `POST /popredi` | přenese okno GeoKuku do popředí a vyžádá mu focus; Windows programu na pozadí focus dát nemusí, okno pak jen bliká na hlavním panelu |
 | `POST /podklad` | přepne mapu, `jmeno` je vnitřní název, např. `BASE_M` (Základní), `TURIST_M` (Turistická), `OPHOTO_M` (Letecká), `WTURIST_WINTER_M` (Turistická zimní), `OPEN_STREET` (OpenStreetMap); uživatelská mapa `user-<označení>` |
 | `POST /prenacti` | znovu načte keše ze všech zdrojů |
 
@@ -45,14 +47,16 @@ v PowerShellu pište `curl.exe`):
 
 ```
 curl -X POST "http://127.0.0.1:48321/kes?kod=GC12345"
+curl -X POST "http://127.0.0.1:48321/kes?kod=https://coord.info/GC12345&focus=ne"
 ```
 
 ## Bezpečnost
 
 GeoKuk naslouchá jen na adrese `127.0.0.1`, z jiných počítačů se
 k němu nikdo nepřipojí. Požadavky z webových stránek (s hlavičkou
-`Origin`) program odmítá, takže ho nemůže ovládat žádná stránka
-otevřená v prohlížeči.
+`Origin` nebo s jinou hlavičkou `Host` než `127.0.0.1` a `localhost`)
+program odmítá, takže ho nemůže ovládat žádná stránka otevřená
+v prohlížeči.
 
 Dálkové ovládání nemá žádné heslo ani jiné ověření: příkazy může poslat
 každý program spuštěný na tomto počítači. Zapínejte ho jen tehdy, když

@@ -1,10 +1,11 @@
 GeoKuk je program pro plánování geovýletů nad českými mapami: zobrazí
 keše z GPX souborů, z GeoGetu, z GSAKu nebo z OpenSAKu na mapách Mapy.cz,
-OpenStreetMap, Freemap Slovakia, ČÚZK a ZBGIS, umí v nich hledat, filtrovat je,
-plánovat cesty a mapu vytisknout nebo uložit pro GPS a Google Earth.
-Běží na Windows, Linuxu i macOS.
+OpenStreetMap, Freemap Slovakia, ČÚZK, ZBGIS, na mapách Německa, Rakouska
+a Švýcarska i na offline mapách bez internetu. Umí v nich hledat, filtrovat je,
+plánovat cesty a challenge, ukázat turistické známky a mapu vytisknout nebo
+uložit pro GPS a Google Earth. Běží na Windows, Linuxu i macOS.
 
-Tato wiki popisuje verzi **6.4.0**.
+Tato wiki popisuje verzi **6.5.0**.
 
 ![Hlavní okno GeoKuku](obrazky/hlavni-okno.png)
 
@@ -15,11 +16,14 @@ Tato wiki popisuje verzi **6.4.0**.
 
 ## Práce s programem
 - [[Ovládání mapy|Ovládání-mapy]] – myš, klávesy, stavový řádek
-- [[Mapové podklady a cache|Mapové-podklady-a-cache]] – výběr mapy, práce bez internetu
+- [[Mapové podklady a cache|Mapové-podklady-a-cache]] – výběr mapy, cache dlaždic
+- [[Offline mapy|Offline-mapy]] – stažení map, témata, práce bez internetu
 - [[Filtry a zobrazení keší|Filtry-a-zobrazení-keší]]
 - [[Detail keše|Detail-keše]]
 - [[Hledání keše, adresy a souřadnic|Hledání]]
 - [[Výlety a cesty|Výlety-a-cesty]]
+- [[Plánovač challenge|Plánovač-challenge]] – 360° a matice D/T
+- [[Turistické známky|Turistické-známky]] – sbírka a prodejní místa na mapě
 - [[Tisk a rendrování map|Tisk-a-rendrování-map]]
 
 ## Pro pokročilé

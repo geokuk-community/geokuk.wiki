@@ -23,17 +23,44 @@ U keší navíc:
 - datum a čas nálezu (zeleně), když jste keš našli,
 - **Hodnocení:** hodnocení na geocaching.cz v procentech / počet
   hodnocení, **moje:** vaše známka, **BestOf:** počet BestOf; `?`
-  znamená, že hodnota v datech není,
+  znamená, že hodnota v datech není (u novějších keší se tyto údaje
+  nevyplňují),
 - počet favoritů (hvězdička s číslem),
 - tlačítko **Hint**.
 
+Kód keše a datum nálezu mají odstín upravený podle vzhledu programu,
+aby byly čitelné na světlém i tmavém pozadí.
+
 U českého geodetického bodu ukazuje souřadnice S-JTSK (**y =**,
-**x =**).
+**x =**). Detail [[turistické známky|Turistické-známky]] ukazuje stav
+ve sbírce, zemi, popis a odkazy, detail prodejního místa jeho web
+a souhrn prodávaných známek.
+
+## Sektor plánovače challenge
+
+Když je zapnutý [[plánovač challenge|Plánovač-challenge]] se
+zobrazenou challenge 360°, má detail keše řádek se sektorem, ve kterém
+keš leží, třeba „Sektor 213°“. U keše, která leží do 0,05° od hranice
+sektoru, je před číslem znak ≈ („Sektor ≈213°“), protože není jisté,
+do kterého sektoru patří.
+
+## Souvisí
+
+Když má kešoid související kešoidy, je v detailu oddíl **Souvisí**:
+u prodejního místa turistických známek známky, které prodává (nadpis
+**Prodává**), u známky prodejní místa (**Prodává se v**). Nadpis
+skupiny má počet. Každý řádek má ikonu, kód a název, u známky i stav
+ve sbírce. Kešoid skrytý filtrem je šedý s poznámkou „(skryté
+filtrem)“. Kliknutím na řádek se mapa přesune na související kešoid
+a ukáže se jeho detail. Bez souvislostí oddíl v detailu není.
+
+Stejné kešoidy nabízí v nabídce pravého tlačítka podmenu **Přejít
+na**, viz [[Turistické známky|Turistické-známky]].
 
 ## Hint
 
 Tlačítko **Hint** ukáže rozkódovaný hint v samostatném okně. U keší
-z databáze GeoGetu nebo GSAKu se hint přečte z databáze až teď, takže
+z databáze GeoGetu, GSAKu nebo OpenSAKu se hint přečte z databáze až teď, takže
 databáze musí být dostupná. Když keš hint nemá, okno napíše „Keš nemá
 hint.“ a tlačítko zešedne.
 

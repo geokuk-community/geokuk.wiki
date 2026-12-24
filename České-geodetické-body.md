@@ -65,6 +65,8 @@ Waymark kategorie Czech Geodetic Points, v jehož názvu je číslo bodu
 (třeba `2106-17`), GeoKuk připojí k bodu se stejným číslem: bod převezme
 název, autora, datum a odkaz waymarku a waymark se zvlášť nezobrazí.
 Waymark, ke kterému se bod nenajde, zůstane obyčejným waymarkem.
+Páruje se waymark nalezený i nenalezený, načtený z GPX nebo z databáze
+GeoGetu či OpenSAKu.
 
 Vztah bodu:
 

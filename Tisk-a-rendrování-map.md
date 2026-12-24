@@ -1,7 +1,9 @@
 **Soubor > Tisknout/Rendrovat...** (Ctrl+P, nebo tlačítko s tiskárnou
 na nástrojové liště) otevře okno **Tisknout/Rendrovat**. Uloží nebo
 vytiskne mapu i s kešemi, cestami a mřížkami tak, jak jsou zobrazené
-v hlavním okně.
+v hlavním okně, včetně vrstev **Turistické a cyklotrasy**
+a **ČÚZK – Stínovaný reliéf** z menu Mapy a stínování terénu offline
+mapy.
 
 ![Tisknout/Rendrovat](obrazky/rendr-dialog.png)
 
@@ -29,6 +31,12 @@ v hlavním okně.
 6. Klikněte na **Rendrovat** (u tisku **Tisknout**). Tlačítko ukazuje
    velikost obrázku v pixelech a odhad paměti; když je obrázek příliš
    velký, zmenšete měřítko nebo výřez.
+
+Velmi velký výstup (od 100 Mpx, třeba výřez obrazovky v mnohem
+podrobnějším měřítku) má na tlačítku červený dovětek „velmi velký
+výstup“. Před spuštěním se GeoKuk zeptá v okně **Velmi velký výstup**,
+kolik pixelů výsledek bude mít, a nabídne **Rendrovat**, **Nastavit
+měřítko mapy N** (převezme měřítko hlavního okna) nebo **Zrušit**.
 
 Hotový soubor GeoKuk ohlásí hláškou „Byl vytvořen soubor …“. Výchozí
 složky jsou `data\render\obrazky`, `data\render\kmz` a

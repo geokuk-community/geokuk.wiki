@@ -2,6 +2,8 @@ Ve firmě nebo ve škole často nejde na internet přímo, jen přes HTTP
 proxy. GeoKuk nemá vlastní nastavení proxy. Mapy, offline mapy, hledání
 adres i kontrolu aktualizací stahuje přes Javu, a ta proxy použije podle
 svých parametrů.
+Stejně stahuje i seznam
+[[turistických známek|Turistické-známky]].
 
 ## Windows (zip s programem)
 

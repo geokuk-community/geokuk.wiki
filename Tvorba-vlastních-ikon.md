@@ -186,6 +186,11 @@ Jiné alely se zapisují celým jménem `gen-alela`:
   s hodnotou `<alela>` dá waypointu alelu `<gen>-<alela>`. Standard
   takto kreslí stav luštění mystery z tagu `geokuk_mysterstav`, třeba
   `gc!Unknown Cache_mysterstav-lusteni.png`.
+- **turistické známky:** druh `druh-tz` (turistická známka) a `druh-tzp`
+  (prodejní místo známek), vztah `vztah-byl` (byl jsem zde: známku
+  nemáte, ale místo jste navštívili), třeba
+  `_h_druh-tz_vztah-fnd_p7.png`. Krátká jména `tz`, `tzp` a `byl`
+  nejdou.
 
 Neznámé krátké jméno alely načtení sady shodí a GeoKuk ohlásí chybu.
 Úplný seznam genů a alel ukáže **Ikony > Ladění ikon...** se

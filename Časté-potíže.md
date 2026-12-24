@@ -25,20 +25,37 @@ Postupně zkontrolujte:
 
 1. Stavový řádek, pole **Vše:** – když je tam `0/0`, nic se nenačetlo.
    Zkontrolujte složku v **Soubor > Umístění souborů...**. Databáze
-   GeoGetu a GSAKu se čtou, jen když je u nich zaškrtnuté **Aktivní**
-   (ve výchozím nastavení není), viz [[Načtení keší|Načtení-keší]].
+   GeoGetu, GSAKu a OpenSAKu se čtou, jen když je u nich zaškrtnuté
+   **Aktivní**. Při prvním spuštění GeoKuk datové složky těchto programů
+   hledá sám a zapne jen databázi, se kterou jste naposledy pracovali;
+   další vyberte v **Přehledu zdrojů**, viz [[Načtení keší|Načtení-keší]].
 2. **Soubor > Přehled zdrojů...** – není u souboru zrušené **Načíst**?
+   Nemá ve sloupci **Stav** **Chyba čtení** (klik na řádek ukáže důvod)
+   nebo **Zamčeno**? Není typ zdroje vypnutý (Ctrl+1 až Ctrl+4)?
 3. Pole **Filtr:** – když je číslo mnohem menší než u **Vše:**, keše
    skrývá filtr. **Kešoidy > Implicitní výběr** (Alt+F2) ho vrátí do
-   výchozího stavu; zkontrolujte i **Výlet:**, **Hodnocení:**,
-   **BestOf:** a **Favorit:** na nástrojové liště.
-4. Je zaškrtnuté **Kešoidy > Zobrazovat kešoidy**?
+   výchozího stavu; zkontrolujte i **Zobrazit:** (výlet) a **Favorit:**
+   na nástrojové liště.
+4. Je zaškrtnuté **Kešoidy > Zobrazovat kešoidy** (F5)? Když jsou
+   kešoidy skryté, jsou počty ve stavovém řádku jantarově podbarvené
+   a kliknutím na ně se kešoidy zobrazí.
 5. Keše mohou být mimo výřez: **Mapy > Zobrazit všechny keše**.
+
+### Změna v GeoGetu, GSAKu nebo OpenSAKu se v GeoKuku neukázala
+
+GeoKuk změněnou databázi nenačítá hned, ale až jiný program přestane
+zapisovat: 30 sekund po posledním zápisu, po dlouhé sérii zápisů 75
+sekund. Když okno GeoKuku není aktivní, všimne si změny až do minuty.
+Čekající změnu ukazují hodiny u typu zdroje ve stavovém řádku;
+kliknutím na ně se načte hned. Totéž umí odkaz **Načíst hned** v
+**Soubor > Přehled zdrojů...**. Podrobnosti jsou v
+[[Načtení keší|Načtení-keší#změna-databáze-za-běhu]].
 
 ### Načtení keší je pomalé nebo programu dochází paměť
 
-Při velkém počtu keší zvyšte paměť: ve Windows **Soubor > Paměť
-programu...** (platí od příštího spuštění, GeoKuk nabídne restart), na Linuxu a macOS parametr
+Při velkém počtu keší zvyšte paměť: ve Windows a v `GeoKuk.app` pro
+macOS **Soubor > Paměť programu...** (platí od příštího spuštění,
+GeoKuk nabídne restart), při spuštění `geokuk.jar` (Linux) parametr
 Javy, třeba `java -Xmx2g -jar geokuk.jar`. Když paměť dojde úplně,
 GeoKuk napíše „Programu došla paměť, GeoKuk se ukončí.“ s radou, jak
 paměť zvýšit.
@@ -50,11 +67,20 @@ Hlavně na noteboocích se zvětšením obrazovky (třeba 125 %) pomůže
 (písmo a mapa budou menší, ale ostré), nebo **Hardwarové vykreslování
 (Direct3D)**. Změna platí od příštího spuštění, GeoKuk nabídne restart.
 
-**Soubor > Zobrazení programu...** má ještě rámeček **Mapa** (platí hned,
-na Linuxu a macOS je to jediný obsah okna): u offline mapy zvolte
-**Rychlejší**, když kreslí pomalu (menší dlaždice zvětší systém), nebo
-zmenšete písmo a ikony na mapě (80 až 150 %). Viz
-[[Offline mapa|Mapové-podklady-a-cache#offline-mapa]].
+**Soubor > Zobrazení programu...** má ještě rámeček **Mapa (platí
+hned)**, na Linuxu a macOS je to jediný obsah okna:
+
+- **Offline mapa:** **Ostrá**, nebo **Rychlejší**, když offline mapa
+  kreslí pomalu (dlaždice se kreslí v menším rozlišení a systém je
+  zvětší),
+- **Mapa (offline):** velikost popisků, symbolů a čar offline mapy,
+  80 až 200 %,
+- **Ikony keší:** velikost ikon keší na mapě, 1× až 5×.
+
+Větší písmo a ikony se hodí třeba na obrazovce s vysokým rozlišením.
+Viz [[Offline mapy|Offline-mapy#velikost-a-ostrost]].
+
+![Zobrazení programu](obrazky/potize-zobrazeni-programu.png)
 
 ### Okno GeoKuku má na hlavním panelu druhou ikonu
 
@@ -91,7 +117,8 @@ ikony**.
 
 Zkopírujte celou složku s programem (ve Windows třeba `C:\GeoKuk`)
 i se složkou `data`. Ve Windows pak na novém počítači spusťte
-`GeoKuk-prvni-spusteni.cmd`.
+`GeoKuk-prvni-spusteni.cmd`. Na Macu u aplikace ve složce Aplikace
+zkopírujte `GeoKuk.app` a zvlášť složku `~/GeoKuk/data`.
 
 ### Program hlásí, že do složky nelze zapisovat, nebo že je v synchronizované složce
 

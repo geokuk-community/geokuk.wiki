@@ -11,16 +11,16 @@ nevyšla.
 ## Postup
 
 1. Mapy patří do složky `mapy` ve složce `data` (ve Windows vedle
-   složky `program`, na Linuxu a macOS vedle `geokuk.jar`). GeoKuk ji
-   založí při startu.
+   složky `program`, u `geokuk.jar` vedle něj, u aplikace pro macOS
+   v `~/GeoKuk/data` nebo vedle `GeoKuk.app`). GeoKuk ji založí při startu.
 2. Každou mapu uložte do samostatného textového souboru s příponou
    `.mapa` v kódování UTF-8, třeba `data\mapy\cyklo.mapa`. Ve Windows
    zapněte zobrazení přípon, ať soubor není `cyklo.mapa.txt`. Takový
    soubor GeoKuk nenačte a při startu ohlásí „cyklo.mapa.txt: soubor má
    příponu .txt, přejmenujte ho na cyklo.mapa“.
-   - Ve Windows jsou ukázky ve složce `data\mapy-priklady`: zkopírujte
-     soubor mapy, kterou chcete, do `data\mapy`.
-   - Jinak si ukázky stáhněte z
+   - Ukázky GeoKuk při každém startu uloží do složky `data\mapy-priklady`:
+     zkopírujte soubor mapy, kterou chcete, do `data\mapy`.
+   - Najdete je i na GitHubu v
      [priklady/mapy](https://github.com/geokuk-community/geokuk/tree/main/priklady/mapy).
    Ukázky obsahují i vestavěné mapy zapsané jako uživatelské, s názvem
    „(vlastní)“. Na začátku každé ukázky je popis vlastností.
@@ -47,7 +47,10 @@ Název souboru bez přípony je označení mapy (tady `cyklo`): písmena bez
 diakritiky, číslice a pomlčky, na začátku ne pomlčka; velikost písmen
 se nerozlišuje. Dvě uživatelské mapy se stejným názvem v menu nebo stejnou
 klávesovou zkratkou se nezobrazí ani jedna a GeoKuk to ohlásí při
-startu.
+startu. Mapa se zkratkou, kterou už používá program (třeba F4, F5,
+Ctrl+1 až Ctrl+4) nebo vestavěná mapa, se také nezobrazí; GeoKuk při
+startu napíše, kdo zkratku používá („zkratka … už používá …“). Stačí
+zkratku v souboru mapy změnit nebo smazat a GeoKuk restartovat.
 
 ## Vlastnosti
 
@@ -60,9 +63,9 @@ startu.
 | `max` | největší měřítko, nejvýš 22, výchozí 18 |
 | `maxauto` | největší měřítko při automatickém přibližování, výchozí stejné jako `max` |
 | `klavesa` | podtržené písmeno v menu |
-| `zkratka` | klávesová zkratka (např. `u`, `U` pro Shift+U, `F5`, `ctrl U`); nesmí kolidovat s vestavěnými mapami ani zkratkami programu |
+| `zkratka` | klávesová zkratka (např. `u`, `U` pro Shift+U, `alt U`, `ctrl U`); nesmí kolidovat s vestavěnými mapami, zkratkami programu ani jinou uživatelskou mapou |
 | `atribuce` | text vpravo dole v mapě (autor mapy) |
-| `hromadne` | `ano`, pokud mapu jde stahovat hromadně do cache (**Mapy > Postahovat dlaždice...**), výchozí `ne`; u map ze serverů OpenStreetMap (`tile.openstreetmap.org`), Mapy.cz a Mapy.com (`mapy.cz`, `mapy.com`) a Waymarked Trails (`tile.waymarkedtrails.org`), včetně jejich subdomén, hromadné stahování nejde ani s `ano` |
+| `hromadne` | `ano`, pokud mapu jde stahovat hromadně do cache (**Mapy > Postahovat dlaždice...**), výchozí `ne`; u map ze serverů OpenStreetMap (`tile.openstreetmap.org`), Mapy.cz a Mapy.com (`mapy.cz`, `mapy.com`), Waymarked Trails (`tile.waymarkedtrails.org`), swisstopo (`geo.admin.ch`) a BKG (`geodatenzentrum.de`), včetně jejich subdomén, hromadné stahování nejde ani s `ano` |
 | `hlavicka.<jméno>` | hlavička požadavku (např. `Referer`); `{verze}` se nahradí verzí GeoKuku |
 
 Adresa smí obsahovat jen `{z}`, `{x}` a `{y}`. Když poskytovatel uvádí
